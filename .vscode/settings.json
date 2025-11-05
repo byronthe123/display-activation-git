@@ -1,0 +1,7 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/7e3e84da-9cdf-4b81-a06e-e2d4c4536865/AppServices/subscriptions/7e3e84da-9cdf-4b81-a06e-e2d4c4536865/resourceGroups/appsvc_linux_centralus_premium/providers/Microsoft.Web/sites/eos-native-backend",
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ]
+}
